@@ -1,0 +1,44 @@
+{
+  "total_days": 602,
+  "date_start": "2017-01-05",
+  "date_end": "2018-08-29",
+  "mean_daily_items": 185.63,
+  "median_daily_items": 170.0,
+  "std_daily_items": 104.01,
+  "min_daily_items": 4,
+  "max_daily_items": 1366,
+  "weekday_avg_items": 200.84,
+  "weekend_avg_items": 147.61,
+  "top_5_peak_days": [
+    {
+      "date": "2017-11-24",
+      "items_sold": 1366,
+      "orders_count": 1166,
+      "total_gmv": 152653.74
+    },
+    {
+      "date": "2017-11-25",
+      "items_sold": 580,
+      "orders_count": 498,
+      "total_gmv": 60923.48
+    },
+    {
+      "date": "2017-11-27",
+      "items_sold": 474,
+      "orders_count": 400,
+      "total_gmv": 47923.66
+    },
+    {
+      "date": "2017-11-26",
+      "items_sold": 455,
+      "orders_count": 387,
+      "total_gmv": 44976.28
+    },
+    {
+      "date": "2017-11-28",
+      "items_sold": 431,
+      "orders_count": 376,
+      "total_gmv": 47886.55
+    }
+  ]
+}

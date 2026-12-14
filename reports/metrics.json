@@ -1,0 +1,48 @@
+{
+  "train_rows": 514,
+  "test_rows": 60,
+  "test_date_range": "2018-07-01 to 2018-08-29",
+  "best_model": "ridge_regression",
+  "models": {
+    "naive_lag7_baseline": {
+      "mae": 77.08,
+      "rmse": 94.3,
+      "mape_pct": 67.8,
+      "r2": -0.022
+    },
+    "ridge_regression": {
+      "mae": 41.06,
+      "rmse": 50.72,
+      "mape_pct": 30.65,
+      "r2": 0.704
+    },
+    "random_forest": {
+      "mae": 43.2,
+      "rmse": 54.03,
+      "mape_pct": 37.39,
+      "r2": 0.665
+    },
+    "gradient_boosting": {
+      "mae": 43.64,
+      "rmse": 73.71,
+      "mape_pct": 30.91,
+      "r2": 0.376
+    }
+  },
+  "feature_importances": {
+    "lag_1": 0.3683,
+    "rolling_mean_7": 0.3242,
+    "lag_7": 0.0885,
+    "day_of_week": 0.0853,
+    "is_november_peak": 0.0539,
+    "prev_day_avg_price": 0.0183,
+    "lag_14": 0.0144,
+    "lag_28": 0.0102,
+    "prev_day_avg_freight": 0.0076,
+    "rolling_std_7": 0.0071,
+    "day_of_month": 0.0068,
+    "rolling_mean_28": 0.0063,
+    "is_weekend": 0.005,
+    "month": 0.0042
+  }
+}
